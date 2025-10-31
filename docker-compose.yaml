@@ -1,0 +1,11 @@
+services:
+  xiaomusic:
+    image: hanxi/xiaomusic
+    container_name: xiaomusic
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      XIAOMUSIC_PUBLIC_PORT: 8090
+    volumes:
+      - /share/Container/xiaomusic/music:/app/music
+      - /share/Container/xiaomusic/conf:/app/conf
